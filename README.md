@@ -30,7 +30,7 @@ PIZZAS
 
 PIZZA_TYPES
 
-###SQL Concepts Used
+### SQL Concepts Used
 
 SELECT, WHERE, ORDER BY
 
