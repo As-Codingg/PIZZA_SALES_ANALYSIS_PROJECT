@@ -1,10 +1,10 @@
-# Pizza Sales Analysis – SQL Data Analytics Project
+# <ins>Pizza Sales Analysis – SQL Data Analytics Project</ins>
 
-## Project Overview
+## <ins>Project Overview</ins>
 
 This project looks at pizza sales data with MySQL. The goal is to find business insights about sales performance, revenue, product popularity and how customers order.
 
-### Objectives
+### <ins>Objectives</ins>
 
 Look at orders and revenue.
 
@@ -20,7 +20,7 @@ Look at revenue over time.
 
 Dataset Structure
 
-### The dataset has four tables:
+### <ins>The dataset has four tables</ins>
 
 ORDERS
 
@@ -30,7 +30,7 @@ PIZZAS
 
 PIZZA_TYPES
 
-### SQL Concepts Used
+### <ins>SQL Concepts Used</ins>
 
 SELECT, WHERE, ORDER BY
 
@@ -48,11 +48,11 @@ Window Functions
 
 RANK() and PARTITION BY
 
-### Project Analysis
+### <ins>Project Analysis</ins>
 
 The project has 13 SQL business questions. They are split into Basic, Intermediate and Advanced analysis.
 
-### Tools Used
+### <ins>Tools Used</ins>
 
 MySQL
 
@@ -60,7 +60,7 @@ MySQL Workbench
 
 Canva
 
-### Project Files
+### <ins>Project Files</ins>
 
 SQL_Queries: Holds all the SQL analysis queries.
 
@@ -68,6 +68,6 @@ Presentation: Holds the project presentation.
 
 Screenshots: Holds screenshots of queries and outputs.
 
-### Conclusion
+### <ins>Conclusion</ins>
 
 This project shows SQL skills used on a relational sales dataset. It also shows how SQL can pull out business insights.
